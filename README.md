@@ -30,29 +30,14 @@ After an interview, users can review their performance, explore previous session
 
 ## Screenshots
 
-### Home page
+### Home Page
+![Home Dashboard](./home-dashboard.webp)
 
-The landing page introduces the platform and provides entry points to start an interview or view previous sessions.
+### Live Interview
+![Live Interview](./live-interview.webp)
 
-<p align="center">
-  <img src="./screenshots/home-dashboard.webp" alt="InterviewIQ.AI home page" width="92%">
-</p>
-
-### Live interview experience
-
-The interview interface presents the current question, captures the candidate's response, and provides a timed practice flow.
-
-<p align="center">
-  <img src="./screenshots/live-interview.webp" alt="InterviewIQ.AI live interview interface" width="92%">
-</p>
-
-### AI-powered capabilities
-
-The platform highlights answer evaluation, resume-based interview preparation, downloadable reports, and interview history analytics.
-
-<p align="center">
-  <img src="./screenshots/ai-capabilities.webp" alt="InterviewIQ.AI advanced AI capabilities section" width="92%">
-</p>
+### AI Capabilities
+![AI Capabilities](./ai-capabilities.webp)
 
 ## Key Features
 
